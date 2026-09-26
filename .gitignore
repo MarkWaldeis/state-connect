@@ -1,0 +1,9 @@
+node_modules
+dist
+dist-check
+.DS_Store
+*.local
+.env
+.env.*
+*.pem
+credentials.json

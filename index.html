@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>State Connect: Traffic Control</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;700&family=Fraunces:opsz,wght@9..144,560;9..144,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%232f6f74' width='32' height='32' rx='6'/%3E%3Cpath d='M6 20h20M8 20v-6l4-5 4 5 4-4 4 4v6' fill='none' stroke='%23f4e7c4' stroke-width='2'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="map"></canvas>
+      <div id="grain" aria-hidden="true"></div>
+      <header id="hud"></header>
+      <div id="maptools">
+        <button type="button" data-act="zoom" data-n="1" aria-label="Vergrößern">+</button>
+        <button type="button" data-act="zoom" data-n="-1" aria-label="Verkleinern">−</button>
+        <button type="button" data-act="fit-map">Karte</button>
+      </div>
+      <div id="draglabel" hidden></div>
+      <div id="tutorial" hidden></div>
+      <div id="sheet" hidden></div>
+      <nav id="dock"></nav>
+      <div id="toasts" aria-live="polite"></div>
+      <div id="modal" hidden></div>
+      <div id="menu"></div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
